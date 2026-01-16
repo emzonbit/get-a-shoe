@@ -1,0 +1,200 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.headercontainer{
+    display: flex;
+    margin: 0px auto;
+    justify-content: space-between;
+    padding-top: 40px;
+    width: 75%;
+    border-bottom: 1px solid black;
+}
+.headercontainer .logocontainer h1{
+    font-size: 40px;
+    font-weight: 900;
+    font-family: cursive;
+}
+.menucontainer{
+    margin: 0px;
+    padding-top: 40px;
+}
+.headercontainer .menucontainer a{
+    text-decoration: none;
+    font-size: 23px;
+    color: grey;
+    margin: 0px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+.headercontainer .menucontainer a:hover{
+    color: black;
+
+}
+.profilecontainer{
+    margin: 0px;
+    padding-top:20px ;
+}
+.headercontainer .profilecontainer img{
+    width: 60px;
+}
+.herosection{
+    display: flex;
+    width: 75%;
+    margin: 100px auto;
+}
+.firstsection{
+    display: block;
+}
+.secondsemi{
+    display: flex;
+    margin-top: 20px;
+}
+.firstsemi img{
+    width: 600px;
+    border-radius: 10px;
+}
+.secondsemi img{
+    width: 118px;
+    margin-right: 43px;
+    border-radius: 10px;
+}
+.secondsection{
+    width: 500px;
+    margin-left: 100px;
+    padding-top: 40px;
+}
+.secondsection h6{
+    color: grey;
+    font-size: 15px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+.secondsection h1{
+    font-size: 45px;
+    font-weight: 900;
+    font-family: cursive;
+    margin-top: 0px;
+}
+.secondsection p{
+    font-size: 20px;
+    color: grey;
+}
+.secondsection .white{
+    background-color: transparent;
+    color: black;
+    font-size: 25px;
+    border: none;
+    font-weight: 900;
+    cursor: pointer;
+}
+.secondsection .black{
+    background-color: black;
+    color: white;
+    font-size: 25px;
+    border: black;
+    font-weight: 900;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.secondsection .underline{
+    text-decoration: line-through;
+    font-size: 25px;
+    margin-top: 13px;
+}
+.secondsection .counter{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 10px;
+    border-radius: 12px;
+    background-color: transparent;
+}
+.secondsection .btn{
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    color: #D56C2B;
+    font-weight: 900;
+    cursor: pointer;
+    background-color: transparent;
+    font-size: 15px;
+}
+.secondsection .cart{
+    padding: 10px 55px;
+    background-color: #D56C2B;
+    border: none;
+    border-radius: 10px;
+}
+
+
+/* RESPONSIVENESS */
+@media (min-width:993px){
+    .hamburgercontainer{
+        display: none;
+    }
+}
+@media (max-width:576px){
+    .menucontainer{
+        display: none;
+    }
+    .headercontainer{
+    display: flex;
+    margin: 0px auto;
+    justify-content: space-between;
+    padding-top: 40px;
+    width: 80%;
+    border-bottom: 1px solid black;
+}
+.headercontainer .logocontainer h1{
+    font-size: 33px;
+    font-weight: 900;
+    font-family: cursive;
+    margin: 0px;
+}
+.profilecontainer{
+    margin: 0px;
+    padding: 0px;
+
+}
+.headercontainer .profilecontainer img{
+    width: 40px;
+    padding-bottom: 7px;
+}
+.headercontainer .profilecontainer svg{
+    width: 40px;
+}
+.herosection{
+    display: block;
+    width: 80%;
+    margin: 100px auto;
+}
+.firstsemi img{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    margin: 0px auto;
+}
+.secondsemi{
+    display: flex;
+    margin-top: 20px;
+    width: 100%;
+}    
+.secondsemi img{
+    width: 80px;
+    margin-right: 42px;
+    border-radius: 10px;
+}
+.secondsection{
+    width: 100%;
+    margin-left: 100px;
+    padding-top: 40px;
+    margin: 0px auto;
+
+}
+}
+
+
+
+
